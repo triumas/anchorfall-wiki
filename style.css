@@ -1,5 +1,3 @@
-/* Anchorfall Wiki: the Calamity wiki's layout (header + search, left navigation, infobox on the right, recipe tables,
-   navboxes) in flat deep blue. Rules: Anchorfall_Design/wiki/STYLE.md (no gradients, glass, glows or hover tricks). */
 :root {
   --bg: #0b1220; --panel: #111a2c; --panel2: #16213a; --bar: #1c2c4d; --line: #26385c; --line2: #33507f;
   --text: #dde5f2; --muted: #8b99b5; --link: #6db8f2; --link-v: #a99cf0; --link-h: #b3dcff; --ext: #93a9e8;
@@ -12,8 +10,6 @@ a.ext { color: var(--ext); }
 .muted { color: var(--muted); }
 img.px, img.ico { image-rendering: pixelated; }
 
-/* layout: MediaWiki Vector like the Calamity wiki: logo + boxed sidebar portals on the left, page tabs + search
-   above a bordered content panel. Phones get a top bar instead of the sidebar. */
 .wrap { display: flex; max-width: 1320px; margin: 0 auto; padding: 0 12px; }
 .mtop { display: none; }
 .logo, .logo:visited, .logo:hover, .sidelogo, .sidelogo:visited, .sidelogo:hover { text-decoration: none; }
@@ -51,7 +47,6 @@ h2 a, h2 a:visited { color: var(--text); }
 h3 { font: 700 16px/1.3 var(--hfont); margin: 18px 0 8px; }
 .foot { text-align: center; color: var(--muted); font-size: 12px; padding: 14px 16px 24px; }
 
-/* infobox */
 .infobox { float: right; width: 300px; margin: 0 0 16px 22px; background: var(--panel2); border: 1px solid var(--line2); border-radius: 3px; }
 .ib-name { text-align: center; font: 700 18px/1.3 var(--hfont); padding: 8px; background: var(--bar); border-bottom: 1px solid var(--line2); }
 .ib-img { display: flex; justify-content: center; align-items: center; min-height: 110px; padding: 14px; background: #0e1626; }
@@ -63,11 +58,9 @@ h3 { font: 700 16px/1.3 var(--hfont); margin: 18px 0 8px; }
 .infobox td { padding: 5px 10px; border-top: 1px solid var(--line); }
 .tt div { margin-bottom: 2px; } .flavor { font-style: italic; color: var(--muted); }
 
-/* clips */
 .clip { margin: 14px 0; max-width: 640px; } .clip video { width: 100%; border: 1px solid var(--line2); display: block; image-rendering: pixelated; }
 .clip figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; }
 
-/* tables */
 table.wt { border-collapse: collapse; margin: 8px 0 14px; background: var(--panel2); font-size: 14px; }
 table.wt th { background: var(--bar); padding: 6px 10px; text-align: left; border: 1px solid var(--line2); font-weight: 600; }
 table.wt td { padding: 6px 10px; border: 1px solid var(--line); vertical-align: middle; }
@@ -77,14 +70,12 @@ ul.ing { margin: 0; padding: 0; list-style: none; } ul.ing li { margin: 2px 0; }
 img.ico { height: 22px; max-width: 30px; object-fit: contain; vertical-align: middle; margin-right: 5px; }
 .qty { color: var(--muted); }
 
-/* navbox */
 .navbox { clear: both; margin-top: 30px; border: 1px solid var(--line2); }
 .nb-h { background: var(--bar); text-align: center; padding: 5px; font: 700 15px/1.3 var(--hfont); }
 .nb-h a, .nb-h a:visited { color: var(--text); }
 .nb-b { padding: 8px 12px; background: var(--panel2); line-height: 2.1; text-align: center; }
 .catlinks { clear: both; margin-top: 20px; padding: 7px 10px; border: 1px solid var(--line); font-size: 13px; background: var(--panel2); }
 
-/* main page */
 .mp-hero { padding: 16px 20px; border: 1px solid var(--line2); border-left: 4px solid var(--accent); background: var(--panel2); }
 .mp-hero-t { font: 700 24px/1.2 var(--hfont); margin-bottom: 6px; }
 .mp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
@@ -98,12 +89,10 @@ img.ico { height: 22px; max-width: 30px; object-fit: contain; vertical-align: mi
 .card img { width: 40px; height: 40px; object-fit: contain; image-rendering: pixelated; }
 .card-t { display: block; font: 700 17px/1.3 var(--hfont); color: var(--link); } .card-s { color: var(--muted); font-size: 13px; }
 
-/* coins */
 .coin { font-weight: 700; } .coin::after { font-weight: 400; font-size: 12px; margin-left: 2px; }
 .pc { color: #c8d4ff; } .pc::after { content: "PC"; } .gc { color: #e8c45a; } .gc::after { content: "GC"; }
 .sc { color: #c3ccd6; } .sc::after { content: "SC"; } .cc { color: #d98f5c; } .cc::after { content: "CC"; }
 
-/* Anchorfall's own animated rarities (the same colours the names pulse through in game) */
 @keyframes vex { 0%,100% { color: #ff303e; } 50% { color: #ff9676; } }
 @keyframes t2 { 0%,100% { color: #50e637; } 50% { color: #ffffff; } }
 @keyframes dune { 0%,100% { color: #c8f050; } 50% { color: #e2b884; } }
