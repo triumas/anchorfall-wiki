@@ -1,8 +1,9 @@
+@font-face { font-family: "Andy Bold"; src: url("AndyBold.ttf") format("truetype"); font-display: swap; }
 :root {
   --bg: #0b1220; --panel: #111a2c; --panel2: #16213a; --bar: #1c2c4d; --line: #26385c; --line2: #33507f;
   --text: #dde5f2; --muted: #8b99b5; --link: #6db8f2; --link-v: #a99cf0; --link-h: #b3dcff; --ext: #93a9e8;
   --accent: #4aa3e8; --hfont: "Exo 2", "Segoe UI", Arial, sans-serif;
-  --tfont: "Balsamiq Sans", "Exo 2", "Segoe UI", Arial, sans-serif;
+  --tfont: "Andy Bold", "Exo 2", "Segoe UI", Arial, sans-serif;
   --tline: 1px 0 0 #000, -1px 0 0 #000, 0 1px 0 #000, 0 -1px 0 #000, 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
 }
 * { box-sizing: border-box; }
@@ -148,5 +149,5 @@ figure.shot figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; 
   table.md th, table.md td { min-width: 9em; }
   table.md td:first-child, table.md th:first-child { min-width: 6em; }
 }
-.gt { font-family: var(--tfont); font-weight: 700; letter-spacing: .2px; }
+.gt { font-family: var(--tfont); font-weight: 400; letter-spacing: .2px; }
 .gt:not(.r-phoenix):not(.r-wraith):not(.r-outlaw) { text-shadow: var(--tline); }
